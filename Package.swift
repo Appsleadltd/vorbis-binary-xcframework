@@ -24,6 +24,6 @@ let package = Package(
         .binaryTarget(
             name: "vorbis",
             url: "https://github.com/Appsleadltd/Vorbis/releases/download/1.0.0/vorbis.xcframework.zip",
-            checksum: "CHECKSUM_HERE"),
+            checksum: "8a477db51b74de9add003d38a1a46d25d48adf8856a5fd4666cc602d57727861"),
     ]
 )
